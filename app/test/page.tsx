@@ -7,7 +7,7 @@ export default async  function test() {
 
       <div className="flex flex-col items-center justify-center font-sans py-8  font-sans text-4xl font-black">
           <div className="flex flex-col font-sans py-8  font-sans text-4xl font-black "> 1 Urządzenie
-              <div className="flex w-full max-md:flex-col text-2xl font-lg py-5">
+              <div className="flex w-full max-md:flex-col  text-2xl font-lg py-5">
                 <div className="flex flex-col max-w-max bg-zinc-900 rounded-2xl p-1 m-1 w-1/4 max-md:w-full">1 Miesąc
                     <div className="text-xs font-light py-1 mt-2 ">
                         <p className="mb-3 ">Ponad 60 000 Kanałów teelwizyjnych na żywo</p>
@@ -71,8 +71,8 @@ export default async  function test() {
                 </div>
               </div>
           </div>
-          <div className="flex flex-col font-sans py-8 max-md:flex-col font-sans text-4xl font-black "> 2 Urządzenia
-              <div className="flex md:flex-col sm:flex-col w-full text-2xl font-lg py-5">
+          <div className="flex flex-col font-sans py-8  font-sans text-4xl font-black  "> 2 Urządzenia
+              <div className="flex w-full max-md:flex-col  text-2xl font-lg py-5">
                 <div className="flex flex-col max-w-max bg-zinc-900 rounded-2xl p-1 m-1 w-1/4 max-md:w-full">1 Miesąc
                     <div className="text-xs font-light py-1 mt-2 ">
                         <p className="mb-3 ">Ponad 60 000 Kanałów teelwizyjnych na żywo</p>
@@ -136,8 +136,8 @@ export default async  function test() {
                 </div>
               </div>
           </div>
-          <div className="flex flex-col font-sans py-8 max-md:flex-col font-sans text-4xl font-black "> 3 Urządzenia
-              <div className="flex md:flex-col sm:flex-col text-2xl font-lg py-5" >
+          <div className="flex flex-col font-sans py-8  font-sans text-4xl font-black "> 3 Urządzenia
+              <div className="flex w-full max-md:flex-col w-full text-2xl font-lg py-5" >
                 <div className="flex flex-col max-w-max bg-zinc-900 rounded-2xl p-1 m-1 w-1/4 max-md:w-full">1 Miesąc
                     <div className="text-xs font-light py-1 mt-2 ">
                         <p className="mb-3 ">Ponad 60 000 Kanałów teelwizyjnych na żywo</p>
